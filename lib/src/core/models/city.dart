@@ -1,6 +1,6 @@
 import 'package:meta/meta.dart';
 
-/// {@template morrocan_city}
+/// A city record in the bundled snapshot.
 @immutable
 class MorrocanCity {
   /// The id of the city
@@ -9,12 +9,10 @@ class MorrocanCity {
   /// The name of the city
   final String name;
 
-  /// The name of the region where the city is located
+  /// The identifier of the region where the city is located
   final String region;
 
-  /// {@template morrocan_city}
-  /// Represents a city in Morocco.
-  /// {@endtemplate}
+  /// Creates a city record.
   const MorrocanCity({
     required this.id,
     required this.name,
