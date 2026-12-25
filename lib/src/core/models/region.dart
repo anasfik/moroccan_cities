@@ -1,6 +1,6 @@
 import 'package:meta/meta.dart';
 
-/// {@template morrocan_region}
+/// A region record in the bundled snapshot.
 @immutable
 class MorrocanRegion {
   /// The id of the region
@@ -9,9 +9,7 @@ class MorrocanRegion {
   /// The name of the region
   final String name;
 
-  /// {@template morrocan_region}
-  /// Represents a region in Morocco.
-  /// {@endtemplate}
+  /// Creates a region record.
   const MorrocanRegion({
     required this.id,
     required this.name,
